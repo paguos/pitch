@@ -7,7 +7,7 @@ RUN go mod download
 COPY . .
 RUN CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH go build -o /out/server ./cmd/server
 
-FROM alpine:3.20
+FROM alpine:3.25
 RUN adduser -D -u 10001 app
 WORKDIR /app
 COPY --from=build /out/server /app/server
