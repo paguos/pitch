@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.6.1](https://github.com/paguos/pitch/compare/v0.6.0...v0.6.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** build on Node 26 and Go 1.27 ([#96](https://github.com/paguos/pitch/issues/96)) ([c2986b0](https://github.com/paguos/pitch/commit/c2986b09993d3156c75f065e220aad2ea7caaa81))
+* **deps:** bump minimatch, @typescript-eslint/eslint-plugin and @typescript-eslint/parser ([#80](https://github.com/paguos/pitch/issues/80)) ([8584bd3](https://github.com/paguos/pitch/commit/8584bd33f201f554c4b22a79cbe278a069d25d8b))
+* **deps:** bump node from 20-alpine to 25-alpine in /frontend ([#89](https://github.com/paguos/pitch/issues/89)) ([cb958fa](https://github.com/paguos/pitch/commit/cb958fa706a38faa6f997332bfec608c1a7ebe5d))
+* **deps:** bump the docker group across 2 directories with 2 updates ([#93](https://github.com/paguos/pitch/issues/93)) ([1216d34](https://github.com/paguos/pitch/commit/1216d341f1265a3cb7263e2838ba57d51b288e9b))
+* **deps:** bump the go group across 1 directory with 6 updates ([#90](https://github.com/paguos/pitch/issues/90)) ([f79104d](https://github.com/paguos/pitch/commit/f79104deaa0d8f200f99fdbcf22ea1e6f7ba93c5))
+
 ## [0.6.0](https://github.com/paguos/pitch/compare/v0.5.1...v0.6.0) (2026-11-21)
 
 
