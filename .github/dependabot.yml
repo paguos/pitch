@@ -33,6 +33,16 @@ updates:
     groups:
       frontend:
         update-types: ["minor", "patch"]
+    ignore:
+      # ESLint 9+ dropped eslintrc support (this repo uses frontend/.eslintrc.cjs)
+      # and eslint-plugin-react-hooks 4.x / eslint-plugin-react 7.x do not declare
+      # support for ESLint 10. Wait until the lint setup is migrated to flat config
+      # and the plugins support the target ESLint major, then remove this entry.
+      - dependency-name: "eslint"
+        update-types: ["version-update:semver-major"]
+      # @eslint/js must track the ESLint major.
+      - dependency-name: "@eslint/js"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "docker"
     directories:
