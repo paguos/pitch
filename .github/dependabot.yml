@@ -47,6 +47,11 @@ updates:
       # (0.4.x supports ESLint 8). Remove once ESLint is upgraded (see above).
       - dependency-name: "eslint-plugin-react-refresh"
         versions: [">=0.5.0"]
+      # typescript 7 (#106) fails npm install: @typescript-eslint/* 8.x only
+      # declares support for typescript >=4.8.4 <6.1.0. Wait until
+      # typescript-eslint supports TypeScript 7, then remove this entry.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "docker"
     directories:
