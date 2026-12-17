@@ -6,7 +6,6 @@ module.exports = {
     'eslint:recommended',
     'plugin:@typescript-eslint/recommended',
     'plugin:react/recommended',
-    'plugin:react-hooks/recommended',
   ],
   parser: '@typescript-eslint/parser',
   parserOptions: { ecmaVersion: 'latest', sourceType: 'module' },
@@ -14,6 +13,12 @@ module.exports = {
   settings: { react: { version: 'detect' } },
   ignorePatterns: ['dist', 'node_modules', '.eslintrc.cjs', 'vite.config.ts', 'tailwind.config.js', 'postcss.config.js'],
   rules: {
+    // eslint-plugin-react-hooks 7's `recommended` preset adds React Compiler
+    // rules (set-state-in-effect, purity, ...) that flag existing code. Keep
+    // the two classic rules until the code is migrated; then switch back to
+    // `plugin:react-hooks/recommended`.
+    'react-hooks/rules-of-hooks': 'error',
+    'react-hooks/exhaustive-deps': 'warn',
     'react/react-in-jsx-scope': 'off',
     'react/prop-types': 'off',
     '@typescript-eslint/no-unused-vars': ['warn', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
