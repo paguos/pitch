@@ -27,7 +27,7 @@
     "autoprefixer": "^10.7.1",
     "eslint": "^8.57.1",
     "eslint-plugin-react": "^7.35.2",
-    "eslint-plugin-react-hooks": "^4.6.2",
+    "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.4.12",
     "postcss": "^8.5.34",
     "prettier": "^3.10.2",
