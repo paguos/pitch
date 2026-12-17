@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.2](https://github.com/paguos/pitch/compare/v0.6.1...v0.6.2) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump golang.org/x/crypto ([#99](https://github.com/paguos/pitch/issues/99)) ([3e0b001](https://github.com/paguos/pitch/commit/3e0b00197dbdaed6ef3410706673847005aa8283))
+* **deps:** bump react-router and react-router-dom in /frontend ([#74](https://github.com/paguos/pitch/issues/74)) ([a2518dc](https://github.com/paguos/pitch/commit/a2518dc0cd427c2923f88755e1da5d34f17facaf))
+
 ## [0.6.1](https://github.com/paguos/pitch/compare/v0.6.0...v0.6.1) (2026-12-09)
 
 
