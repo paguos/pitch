@@ -34,6 +34,11 @@ updates:
       frontend:
         update-types: ["minor", "patch"]
     ignore:
+      # tailwindcss 4 (#116) breaks the build: the PostCSS plugin moved to
+      # @tailwindcss/postcss and config/@tailwind directives changed to CSS-first.
+      # Wait until the Tailwind v4 migration is done by hand, then remove this entry.
+      - dependency-name: "tailwindcss"
+        update-types: ["version-update:semver-major"]
       # ESLint 9+ dropped eslintrc support (this repo uses frontend/.eslintrc.cjs)
       # and eslint-plugin-react-hooks 4.x / eslint-plugin-react 7.x do not declare
       # support for ESLint 10. Wait until the lint setup is migrated to flat config
